@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthPlus Pharmacy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="pharma.css">
+    <link rel="icon" href="switzerland-flag-heart-banner__1_-removebg-preview.png" type="image/x-icon">
+    
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <img src="switzerland-flag-heart-banner__1_-removebg-preview.png" width="150px" alt="HealthPlus Pharmacy" class="logo" id="logo">
+                <h1>Health<span>Plus</span></h1>
+            </div>
+            <nav class="navbar">
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu">
+                <i class="fas fa-bars"></i>
+            </div>
+            
+        </div>
+
+    </header>
+
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h2 class="slide-in">Your Health is Our Priority</h2>
+                <p class="fade-in">Quality medicines for a healthier tomorrow. We provide the best pharmaceutical care to our community.</p>
+                <a href="#products" class="btn pulse">Explore Products</a>
+            </div>
+            <div class="hero-image rotate">
+                <img src="close-up-african-american-hand-holding-stethoscope.jpg" alt="Medicine">
+            </div>
+        </div>
+    </section>
+
+    <section class="importance">
+        <div class="container">
+            <h2 class="section-title">Why Medicines Matter</h2>
+            <div class="importance-grid">
+                <div class="importance-card scale">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>Life Saving</h3>
+                    <p>Medicines prevent, treat, and cure diseases, saving millions of lives every year.</p>
+                </div>
+                <div class="importance-card scale">
+                    <i class="fas fa-smile"></i>
+                    <h3>Quality of Life</h3>
+                    <p>They help manage chronic conditions, reducing pain and improving daily living.</p>
+                </div>
+                <div class="importance-card scale">
+                    <i class="fas fa-shield-virus"></i>
+                    <h3>Disease Prevention</h3>
+                    <p>Vaccines and preventive medicines stop diseases before they start.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<section class="products" id="products">
+    <div class="container">
+        <h2 class="section-title">Our Pharmacy Products</h2>
+        <div class="product-filter">
+            <button class="filter-btn active" data-filter="all">All Products</button>
+        </div>
+        <div class="product-grid">
+            
+            <div class="product-card" data-category="otc">
+                <div class="product-img">
+                    <img src="Pain Relief Tablets.jpg" alt="Pain Relief Tablets">
+                </div>
+                <div class="product-info">
+                    <h3>Pain Relief Tablets</h3>
+                    <p>Fast-acting pain relief for headaches and minor body aches. Contains 50 tablets.</p>
+                    <div class="product-price">
+                        <span class="price">$8.99</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="prescription">
+                <div class="product-img">
+                    <img src="Antibiotic Capsules.jpg" alt="Antibiotic Capsules">
+                </div>
+                <div class="product-info">
+                    <h3>Antibiotic Capsules</h3>
+                    <p>For treatment of bacterial infections. 20 capsules per pack.</p>
+                    <div class="product-price">
+                        <span class="price">$12.99</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            
+            <div class="product-card" data-category="wellness">
+                <div class="product-img">
+                    <img src="Vitamin C Supplements.jpg" alt="Vitamin C Supplements">
+                </div>
+                <div class="product-info">
+                    
+                    <h3>Vitamin C Supplements</h3>
+                    <p>Boosts immune system with 1000mg per tablet. 60 tablets.</p>
+                    <div class="product-price">
+                        <span class="price">$6.99</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+           
+            <div class="product-card" data-category="otc">
+                <div class="product-img">
+                    <img src="Allergy Medication.jpg" alt="Allergy Medication">
+                </div>
+                <div class="product-info">
+                    <h3>Allergy Medication</h3>
+                    <p>Relieves seasonal allergy symptoms. Non-drowsy formula.</p>
+                    <div class="product-price">
+                        <span class="price">$5.99</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+    
+            <div class="product-card" data-category="prescription">
+                <div class="product-img">
+                    <img src="Blood Pressure Medicine.jpg" alt="Blood Pressure Medicine">
+                </div>
+                <div class="product-info">
+                    <h3>Blood Pressure Medicine</h3>
+                    <p>For management of high blood pressure. 30 tablets.</p>
+                    <div class="product-price">
+                        <span class="price">$10.99</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="product-card" data-category="wellness">
+                <div class="product-img">
+                    <img src="Multivitamin Gummies.jpg" alt="Multivitamin Gummies">
+                </div>
+                <div class="product-info">
+                    <h3>Multivitamin Gummies</h3>
+                    <p>Delicious daily vitamins for adults. 90 gummies.</p>
+                    <div class="product-price">
+                        <span class="price">$9.99</span>
+                        <button class="add-to-cart"><i class="fas fa-shopping-cart"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-image slide-in-left">
+                <img src="medical-banner-with-doctor-wearing-goggles.jpg" alt="Our Pharmacy">
+            </div>
+            <div class="about-content slide-in-right">
+                <h2 class="section-title">About HealthPlus</h2>
+                <p>Founded in 2025, HealthPlus Pharmacy has been serving our community with dedication and care. Our team of licensed pharmacists and healthcare professionals are committed to providing personalized service and the highest quality medications.</p>
+                <p>We believe in a holistic approach to health, offering not just medicines but also health advice, screenings, and wellness products.</p>
+                <div class="stats">
+                    <div class="stat">
+                        <h3 class="counter" data-target="15">1</h3>
+                        <p>Years Experience</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="counter" data-target="5000">80</h3>
+                        <p>Happy Customers</p>
+                    </div>
+                    <div class="stat">
+                        <h3 class="counter" data-target="100">19</h3>
+                        <p>Products Available</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-container">
+                <div class="contact-info slide-in-left">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p> nasrudiin.muqdisho.somalia</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+252 615108622</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>idirisabdikadir10@gmail.com</p>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <p>sat-wed: 8AM - 8PM</p>
+                    </div>
+                </div>
+                <form class="contact-form slide-in-right" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" id="name" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="logo-container">
+                        <img src="switzerland-flag-heart-banner__1_-removebg-preview.png" class="logo">
+                        <h3>Health<span>Plus</span></h3>
+                    </div>
+                    <p>Your trusted partner in health and wellness. Providing quality pharmaceutical care since 2025.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/share/1NNhRLfx3X/"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://x.com/ubdyrahman_?t=cqRvmIwHN1ZzOqYhIIiMeA&s=09"><i class="fab fa-twitter"></i></a>
+                        <a href="https://www.instagram.com/saalim_updy_qadar?igsh=Zm52bHd4bG9xZDlt"><i class="fab fa-instagram"></i></a>
+                        <a href="https://api.whatsapp.com/send?phone=252616540295&text=*S44LIMOWW"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+               
+               
+    </footer>
+
+</body>
+</html>
